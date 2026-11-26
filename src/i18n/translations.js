@@ -1,0 +1,68 @@
+
+export const translations = {
+  en: {
+    home: "Home",
+    menu: "Our Menu",
+    about: "About Us",
+    contact: "Contact",
+    cart: "My Cart",
+    welcome: "Welcome to Kivu Taste Restaurant",
+    subtitle: "Discover the authentic taste of Rwanda",
+    orderNow: "Order Now",
+    viewMenu: "View Menu",
+    popular: "Popular Dishes",
+    addToCart: "Add to Cart",
+    checkout: "Checkout",
+    total: "Total",
+    name: "Your Name",
+    phone: "Phone Number",
+    address: "Delivery Address",
+    payment: "Payment Method",
+    sendOrder: "Place Order",
+    footer: "Enjoy the authentic taste of Rwanda."
+  },
+
+  fr: {
+    home: "Accueil",
+    menu: "Notre Menu",
+    about: "À propos",
+    contact: "Contact",
+    cart: "Mon Panier",
+    welcome: "Bienvenue au Restaurant Kivu Taste",
+    subtitle: "Découvrez le goût authentique du Rwanda",
+    orderNow: "Commander",
+    viewMenu: "Voir le Menu",
+    popular: "Plats Populaires",
+    addToCart: "Ajouter au panier",
+    checkout: "Commander",
+    total: "Total",
+    name: "Votre Nom",
+    phone: "Numéro de Téléphone",
+    address: "Adresse de Livraison",
+    payment: "Mode de Paiement",
+    sendOrder: "Valider la commande",
+    footer: "Savourez le goût authentique du Rwanda."
+  },
+
+  rw: {
+    home: "Ahabanza",
+    menu: "Amafunguro",
+    about: "Abo Turibo",
+    contact: "Twandikire",
+    cart: "Agaseke Kanajye",
+    welcome: "Murakaza neza muri Kivu Taste Restaurant",
+    subtitle: "Sogongera ku mafunguro aryoshye yo mu Rwanda",
+    orderNow: "Tanga Itegeko",
+    viewMenu: "Reba Amafunguro",
+    popular: "Amafunguro Akunzwe",
+    addToCart: "Shyira mu Gaseke",
+    checkout: "Komeza Kwishyura",
+    total: "Igiteranyo",
+    name: "Amazina Yawe",
+    phone: "Nimero ya Telefoni",
+    address: "Aho Bazakuzanira",
+    payment: "Uburyo bwo Kwishyura",
+    sendOrder: "Ohereza Itegeko",
+    footer: "Ishimire uburyohe bw'amafunguro nyarwanda."
+  }
+};
