@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kivu-taste-restaurant-dpro.vercel.app/sitemap.xml
