@@ -52,8 +52,10 @@ img {
 
 .brand {
   color: white;
-  font-size: 27px;
+  font-size: 23px;
   font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 .brand span {
@@ -1229,4 +1231,276 @@ textarea:focus-visible {
 .footer-admin a:hover {
   color: #d4a017;
   opacity: 1;
+}
+
+/* =================================
+   KIVU TASTE - MOBILE RESPONSIVE FIX
+================================= */
+
+@media (max-width: 600px) {
+
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    width: 100%;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .navbar nav,
+  .main-navigation {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 14px;
+  }
+
+  .navbar nav a,
+  .main-navigation a {
+    font-size: 13px;
+    padding: 5px;
+  }
+
+  .language-selector {
+    max-width: 100%;
+    margin: 8px auto;
+  }
+
+  .hero {
+    width: 100%;
+    min-height: auto;
+    padding: 45px 18px;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .hero-content > p:not(.small-title) {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .gold-button {
+    max-width: 100%;
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-photo img {
+    width: min(78vw, 300px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .section {
+    padding: 55px 18px;
+  }
+
+  .section h2,
+  .about h2,
+  .contact h2 {
+    font-size: 27px;
+  }
+
+  .meal-grid,
+  .review-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .meal-card img {
+    height: 220px;
+  }
+
+  .developer-services {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-form {
+    flex-direction: column;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .payment-section {
+    padding: 14px;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    max-width: 100%;
+  }
+}
+
+/* =================================
+   KIVU TASTE - MOBILE RESPONSIVE FIX
+================================= */
+
+@media (max-width: 600px) {
+
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    width: 100%;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .navbar nav,
+  .main-navigation {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 14px;
+  }
+
+  .navbar nav a,
+  .main-navigation a {
+    font-size: 13px;
+    padding: 5px;
+  }
+
+  .language-selector {
+    max-width: 100%;
+    margin: 8px auto;
+  }
+
+  .hero {
+    width: 100%;
+    min-height: auto;
+    padding: 45px 18px;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .hero-content > p:not(.small-title) {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .gold-button {
+    max-width: 100%;
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-photo img {
+    width: min(78vw, 300px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .section {
+    padding: 55px 18px;
+  }
+
+  .section h2,
+  .about h2,
+  .contact h2 {
+    font-size: 27px;
+  }
+
+  .meal-grid,
+  .review-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .meal-card img {
+    height: 220px;
+  }
+
+  .developer-services {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-form {
+    flex-direction: column;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .payment-section {
+    padding: 14px;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    max-width: 100%;
+  }
 }

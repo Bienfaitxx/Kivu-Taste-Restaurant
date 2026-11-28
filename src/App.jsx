@@ -1570,9 +1570,9 @@ function adminLogout() {
   return (
     <div className="app">
       <header className="navbar">
-        <a href="#home" className="brand">
-          KIVU <span>TASTE</span>
-        </a>
+       <a href="#home" className="brand">
+  BIENFAIT <span>KIVU TASTE</span>
+</a>
 
         <nav className="main-navigation">
   <a href="#home">{t("home")}</a>
