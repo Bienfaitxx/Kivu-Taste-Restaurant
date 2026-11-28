@@ -1596,7 +1596,7 @@ function adminLogout() {
       <section className="hero" id="home">
         <div className="hero-content">
           <p className="small-title">{t("welcome")}</p>
-          <h1>{t("heroTitle")}</h1>
+         <h1>BIENFAIT KIVU TASTE RESTAURANT</h1>
           <p>{t("heroDescription")}</p>
           <a className="gold-button" href="#menu">
             <Utensils size={18} />
